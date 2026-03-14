@@ -1,4 +1,4 @@
-# Use the lightweight Nginx image
+# Use the lightweight 
 FROM nginx:alpine
 
 # NEW: Update the package manager (apk) and upgrade all installed libraries
